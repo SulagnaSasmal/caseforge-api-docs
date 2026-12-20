@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CaseForge API — Enterprise Compliance Platform Documentation</title>
-<meta name="description" content="CaseForge REST API documentation for case management, compliance workflows, policy automation, and graph analytics.">
+<meta name="description" content="Portfolio sample, not a real product: CaseForge REST API documentation for case management, compliance workflows, policy automation, and graph analytics.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Source+Serif+4:wght@400;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -148,6 +148,10 @@ pre{padding:14px;overflow-x:auto;font-family:'JetBrains Mono',monospace;font-siz
 .footer-t{font-size:11px;color:var(--text-4)}.footer-l{display:flex;gap:18px}
 .footer-l a{font-size:11px;color:var(--text-3)}
 
+.env-pill.sample{color:var(--text);background:var(--accent-bg);border:1px solid var(--accent-border);cursor:default;white-space:nowrap}
+.disclaimer{margin-bottom:24px;padding:14px 18px;font-size:14px;line-height:1.6;color:var(--text);background:var(--accent-bg);border:1px solid var(--accent-border);border-left:4px solid var(--accent);border-radius:8px}
+.disclaimer strong{display:block;font-size:15px}
+@media(max-width:560px){.env-pill.sample{display:none}.base-url{flex-wrap:wrap}.pt{display:block;overflow-x:auto}}
 @media(max-width:900px){.sidebar{display:none}.main{margin-left:0}.content{padding:20px}.tiers{grid-template-columns:1fr}.hdr-search{display:none}}
 
 /* ── COMPLIANCE CERT GRID ── */
@@ -223,7 +227,7 @@ html{scroll-behavior:smooth}::selection{background:rgba(245,158,11,.2);color:var
   </a>
   <div class="hdr-right">
     <div class="hdr-search"><span>⌕</span> Search API docs...<kbd>⌘K</kbd></div>
-    <span class="env-pill live">● Production</span>
+    <span class="env-pill sample">Sample · Not a real product</span>
     <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
   </div>
 </header>
@@ -292,6 +296,11 @@ html{scroll-behavior:smooth}::selection{background:rgba(245,158,11,.2);color:var
 </nav>
 
 <main class="main"><div class="content">
+
+<aside class="disclaimer" aria-label="Disclaimer">
+  <strong>Disclaimer: CaseForge is not a real product.</strong>
+  This site is a portfolio sample that shows API documentation work. There is no CaseForge service, and the URLs, accounts, certifications and data shown are examples only. No company has endorsed it.
+</aside>
 
 <!-- ════════ HERO ════════ -->
 <div class="hero" id="overview">

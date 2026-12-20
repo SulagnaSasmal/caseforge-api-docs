@@ -1,5 +1,7 @@
 # CaseForge API Documentation
 
+> **Disclaimer:** CaseForge is not a real product. This is a portfolio sample that shows API documentation work. There is no CaseForge service, and the URLs, accounts, certifications and data shown are examples only. No company has endorsed it.
+
 > Enterprise AML and SAR filing API reference — built from a production-grade OpenAPI 3.0 specification, normalized to Stripe quality documentation standards with multi-language code samples, CSRF authentication guides, and end-to-end validation walkthroughs.
 
 ![License](https://img.shields.io/badge/license-MIT-blue)
