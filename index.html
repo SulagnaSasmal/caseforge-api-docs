@@ -1253,5 +1253,15 @@ window.addEventListener('scroll',function(){var p=document.getElementById('scrol
 var revObs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('revealed')})},{threshold:0.05});
 document.querySelectorAll('.section').forEach(function(s){revObs.observe(s)});
 </script>
+<!-- Link to the main portfolio -->
+<style>
+body{padding-bottom:4.5rem}
+.portfolio-back{position:fixed;right:1rem;bottom:1rem;z-index:80;padding:.7rem 1rem;border:1px solid #fff;border-radius:999px;background:#5b2bb8;color:#fff;font:600 .875rem/1.2 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.portfolio-back:hover{background:#45208f;color:#fff;text-decoration:underline}
+.portfolio-back:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+@media (max-width:768px){.portfolio-back{position:relative;z-index:1;right:auto;bottom:auto;display:inline-block;margin:1.5rem 1rem}}
+@media print{body{padding-bottom:0}.portfolio-back{display:none}}
+</style>
+<a class="portfolio-back" href="https://sulagnasasmal.com/portfolio.html"><span aria-hidden="true">← </span>Back to Sulagna’s portfolio</a>
 </body>
 </html>
